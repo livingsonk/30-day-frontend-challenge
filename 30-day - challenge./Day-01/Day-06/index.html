@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>STUDENTS' REGISTRATION FORM</title>
+</head>
+
+<body>
+  <h1>THE STUDENTS'REGISTRATION FORM</h1>
+  <form action="SUBMIT" method="post"></form><br>
+<fieldset><legend>STUDENT DETAILS</legend> 
+<br>
+<p><label for="Name">FULL NAME:</label>
+
+  <input type="text" id="name" required place placeholder="FULL NAME REQUIRED">
+  <br></p>
+  
+  <p><label for ="Email">EMAIL:</label>
+      <input type="email" reqiured placeholder="REQUIRED">
+    </p>
+  </fieldset>
+  <label for="password">PASSWORD:</label>
+  <input type="password">
+  <p>
+  <label for="Date">DATE OF BIRTH</label>
+  <input type="Date"></p>
+  <p>
+    <label for="gender" required>GENDER:</label>
+  
+    <select id="gender" name="gender">
+    < option value="gender">
+    <option value="">SELECT GENDER</option>
+<option value="">MALE</option>
+<option value="">FEMALE</option>
+  </select></p>
+  <p>
+<label for="COURSE">Choose a course:</label>
+
+<select id="course" name="course">
+  <option value="">SELECT A COURSE</option>
+  <option value="HTML">HTML</option>
+  <option value="CSS">CSS</option>
+  <option value="JavaScript">JavaScript</option>
+</select>
+  </p>
+  <p> 
+<input type="checkbox" value="checkbox"> I aggree with the terms and conditions
+  </p>
+  <label for="message">Your Message:</label><br>
+
+<textarea id="message" name="message" rows="5" cols="30"
+    placeholder="Write your message here..."></textarea>
+   <p> <button type="submit">REGISTER NOW</button>
+<button type="reset">RESET FORM</button></p>
+</body>
+
+</html>

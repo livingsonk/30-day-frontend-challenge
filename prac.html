@@ -1,0 +1,65 @@
+<!doctype>
+<html> 
+<h1> JESUS IS THE ANSWER</h1>
+
+</html>
+
+<title>
+
+STOP IT PLEASE 
+</title>
+<input type="checkbox" name="subject" value="maths"> Maths <br>
+
+<button type="submit">Submit</button>
+</form> 
+<p>for youtube embed</p>
+<iframe width="200" height="100" 
+  src="https://www.youtube.com/embed/VIDEO_ID" 
+  title="YouTube video player" 
+  frameborder="0" 
+  allowfullscreen>
+  Easy one. YouTube embed uses a tag called `<iframe>`. It's like a small window inside your page that shows YouTube.
+
+The Code
+
+Paste this where you want the video:
+<iframe width="560" height="315" 
+  src="https://www.youtube.com/embed/VIDEO_ID" 
+  title="YouTube video player" 
+  frameborder="0" 
+  allowfullscreen>
+</iframe>
+You only change *VIDEO_ID*.
+
+How To Get VIDEO_ID
+
+If the YouTube link is:
+`https://www.youtube.com/watch?v=dQw4w9WgXcQ`
+
+The ID is after `v=` :
+`dQw4w9WgXcQ`
+
+So your code becomes:
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+*Important:* It must be `/embed/` not `/watch?v=`. That's the mistake everyone makes.
+
+Make It Fit Phone (Responsive)
+
+560px is too wide for phone. Add this CSS in your `<style>`:
+iframe {
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: none;
+}
+Now it will shrink nicely on mobile.
+
+---
+
+te in Spck.
+the corect code is 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+</iframe>
+</body>
+</html>
