@@ -16,6 +16,18 @@ h1,h2 {
 
 .card {
  background-color: white;
+ padding: 20px;
+ margin: 20px;
+ border-radius: 10px;
+}
+
+#main-title {
+ text-transform: uppercase;
+ text-align: center;
+ font-size: 36px;
+}
+.card {
+ background-color: white;
 }
 
 #main-title {
