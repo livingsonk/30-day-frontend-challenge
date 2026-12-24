@@ -1,0 +1,29 @@
+
+body {
+ background-color: #f4f7fb;
+}
+
+p {
+ font-size: 18px;
+ 
+}
+
+h1,h2 {
+ letter-spacing:2px;
+ font-family: Arial,Sans-serif;
+ color:darkblue;
+}
+
+.card {
+ background-color: white;
+}
+
+#main-title {
+ text-transform: uppercase;
+}
+
+nav a {
+ text-decoration: none;
+ 
+}
+
