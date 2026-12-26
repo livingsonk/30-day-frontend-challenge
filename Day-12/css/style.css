@@ -1,0 +1,85 @@
+
+body {
+ background-color: #f4f7fb;
+ font-family:Arial,Poppins,Helvetica, sans-serif ;
+ text-align:Left;
+ font-size:1em;
+}
+
+p {
+ font-size:2em;
+ font-family:Arial,Poppins,San- serif;
+ font-weight:500;
+ line-height:1.6em;
+ text-align:Left;
+ 
+}
+
+h1,h2 {
+ letter-spacing:1px;
+ font-family:Poppins,Arial,"Plus Jakarta Sans",sans-serif;
+ color:darkblue;
+}
+ 
+ #decorated{
+  text-decoration:italic;
+}
+
+.card {
+ background-color: white;
+ padding: 20px;
+ margin: 20px;
+ border-radius: 10px;
+}
+
+#main-title {
+ text-transform:uppercase;
+ text-align:center;
+ font-size: 36px;
+}
+.card {
+ background-color: white;
+}
+
+#main-title {
+ text-transform: uppercase;
+
+ text-decoration: none;
+ font-weight: bold;
+}
+ 
+ nav {
+ display: flex;
+ justify-content: center;
+ gap: 20px;
+ padding: 15px;
+}
+
+nav a {
+ text-decoration: none;
+ font-weight: bold;
+ color: darkblue;
+}
+
+nav a:hover {
+ color: orange;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  color:rgb(192,39,192);
+}
+
+th {
+  background-color: darkblue;
+  color: white;
+}
+
